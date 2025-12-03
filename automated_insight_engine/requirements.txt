@@ -1,0 +1,38 @@
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# CrewAI Agent Framework
+crewai>=0.80.0
+
+# PDF Generation
+reportlab>=4.0.0
+
+# PowerPoint Generation
+python-pptx>=0.6.21
+
+# Configuration
+pyyaml>=6.0
+
+# AI Providers (install one or both)
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# Database support (optional)
+sqlalchemy>=2.0.0
+
+# Excel support (optional)
+openpyxl>=3.1.0
+
+# Image processing
+Pillow>=10.0.0
+
+# Streamlit Frontend
+streamlit>=1.28.0
+
+# For development/testing
+pytest>=7.0.0
+black>=23.0.0
+isort>=5.12.0

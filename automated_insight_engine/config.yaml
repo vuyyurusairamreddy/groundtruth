@@ -1,0 +1,81 @@
+# Automated Insight Engine Configuration
+# This file defines data sources, AI settings, and output preferences
+
+# Report Settings
+report_title: "Weekly AdTech Performance Report"
+report_subtitle: "Automated Analytics Dashboard"
+report_period: "This Week"
+
+# Output Configuration
+output_dir: "output"
+output_formats:
+  - pdf
+  - pptx
+
+# Data Sources
+# Each source should have: name, source_type, and type-specific parameters
+data_sources:
+  - name: ads
+    source_type: csv
+    path: "data/ad_performance.csv"
+  
+  - name: traffic
+    source_type: csv
+    path: "data/foot_traffic.csv"
+  
+  - name: weather
+    source_type: csv
+    path: "data/weather.csv"
+
+# For SQL sources (example):
+# - name: campaign_data
+#   source_type: sql
+#   connection_string: "postgresql://user:pass@localhost/adtech"
+#   query: "SELECT * FROM campaigns WHERE date >= CURRENT_DATE - 7"
+
+# For Excel sources (example):
+# - name: client_data
+#   source_type: excel
+#   path: "data/client_report.xlsx"
+#   sheet_name: "Summary"
+
+# AI Configuration
+ai:
+  # Provider: 'openai', 'gemini', or leave empty for auto-detect
+  provider: "openai"
+  
+  # Model to use (optional - uses defaults if not specified)
+  model: "gpt-4o"
+  
+  # Set to true to use mock AI (no API key required, for testing)
+  use_mock: false
+  
+  # API key (optional - can also use environment variables)
+  # api_key: "your-api-key-here"
+  # Recommended: Set OPENAI_API_KEY or GOOGLE_API_KEY environment variable instead
+
+# Analysis Settings
+analysis:
+  # Date range for analysis (optional)
+  # start_date: "2024-12-01"
+  # end_date: "2024-12-07"
+  
+  # Metrics to highlight
+  key_metrics:
+    - impressions
+    - clicks
+    - conversions
+    - spend
+    - revenue
+    - ctr
+    - roas
+
+# Chart Settings
+charts:
+  style: "seaborn-v0_8-whitegrid"
+  colors:
+    - "#2E86AB"
+    - "#A23B72"
+    - "#F18F01"
+    - "#C73E1D"
+    - "#3B1F2B"

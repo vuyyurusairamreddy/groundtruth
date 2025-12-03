@@ -1,0 +1,29 @@
+{
+  "report_title": "Weekly AdTech Performance Report",
+  "report_subtitle": "Automated Analytics Dashboard",
+  "report_period": "This Week",
+  "output_dir": "output",
+  "output_formats": ["pdf", "pptx"],
+  "data_sources": [
+    {
+      "name": "ads",
+      "source_type": "csv",
+      "path": "data/ad_performance.csv"
+    },
+    {
+      "name": "traffic",
+      "source_type": "csv",
+      "path": "data/foot_traffic.csv"
+    },
+    {
+      "name": "weather",
+      "source_type": "csv",
+      "path": "data/weather.csv"
+    }
+  ],
+  "ai": {
+    "provider": "openai",
+    "model": "gpt-4o",
+    "use_mock": false
+  }
+}
